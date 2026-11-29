@@ -72,5 +72,5 @@ jobs:
           xcodebuild test \
             -project LensLab.xcodeproj \
             -scheme LensLab \
-            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            -destination 'platform=iOS Simulator,name=iPhone 17' \
             CODE_SIGNING_ALLOWED=NO
