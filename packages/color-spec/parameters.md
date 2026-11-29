@@ -29,6 +29,13 @@ Kotlin `temperature`.
   transfer intuition.
 - `vignette` negative = darken.
 
+### Storage vs. interpretation
+
+Values are stored in the normalized form above; the ranges are the same as the
+JSON Schema. Note that `exposure` is stored in **stops** (−4 … 4 EV), not
+normalized: the schema and both native models use EV directly so a preset reads
+the way a photographer thinks.
+
 ## LUT
 
 `lut.strength` blends the look as `result = mix(base, lut(base), strength)`.
