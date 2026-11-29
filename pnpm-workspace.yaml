@@ -1,7 +1,0 @@
-packages:
-  - "packages/*"
-  - "tools/*"
-  - "services/*"
-
-allowBuilds:
-  esbuild: true
