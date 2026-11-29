@@ -1,0 +1,564 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0689173890E207871B1EEB49 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E26B0A61F2730CCF691F2000 /* RootView.swift */; };
+		0B6C2B2CB713D8697F6524E2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 19662CA85420D6750A4E5673 /* Assets.xcassets */; };
+		0EE0CB93CF99E7A9DBA98364 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30DE92BF8E9766A54241122 /* GalleryView.swift */; };
+		414BF6386B98977DBEFA3196 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB5085A20E9133D35FF0F70 /* SettingsView.swift */; };
+		4623873806793AF568A6EB30 /* BundledPresetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7192BC43EEFF786FAE44A261 /* BundledPresetRepository.swift */; };
+		4920BDDE2FF304BF5C4A5657 /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CDBF41D976BEE74D6CE782F /* CameraView.swift */; };
+		576A1ED06DB1CFC7EFEAE841 /* PresetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33A7F6AA8E253DF6DF3BF286 /* PresetsView.swift */; };
+		7D7E33966DEA770CA8EB571D /* PresetDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A42CA595C441E1190C6F1341 /* PresetDecodingTests.swift */; };
+		81331B443BEAD5009FA75380 /* Preset.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D10ECE9033D23BA43DFE91 /* Preset.swift */; };
+		939492FF6A2D22644CE638F9 /* PresetRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE2027AF41E455EEE9B00B84 /* PresetRepository.swift */; };
+		A4F4C4C0774680B0ABC0C841 /* DomainError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 214EF56947D65949E57F470A /* DomainError.swift */; };
+		B511E8F136536352D4FCD0C5 /* AdjustmentsDecodingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61F230DC79132CAB0E2229E5 /* AdjustmentsDecodingTests.swift */; };
+		B9618F72C7521BC4CFC59DA3 /* Presets in Resources */ = {isa = PBXBuildFile; fileRef = FECF68939E7D82C0B21CB483 /* Presets */; };
+		D35894D45632BDCBB6159217 /* PresetsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6CA214282828CDCACEECC63 /* PresetsViewModel.swift */; };
+		E9A7F53D17E002FFAB2A0A95 /* EditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761DDDB86100566342BE6ECA /* EditorView.swift */; };
+		F6AC77553D7CDC21522DE4FD /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB642AFF5C961F0FD0F14C6 /* AppCoordinator.swift */; };
+		F9D65FB02D2AD24385FD3999 /* LensLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8CE731D635A28B2480E2C16 /* LensLabApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7CCCC1F5ED447C40B826FBBA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 27633EA420679E26EE5DEDF2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3ED52D0D04BE3E51975F438A;
+			remoteInfo = LensLab;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		19662CA85420D6750A4E5673 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		214EF56947D65949E57F470A /* DomainError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainError.swift; sourceTree = "<group>"; };
+		33A7F6AA8E253DF6DF3BF286 /* PresetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetsView.swift; sourceTree = "<group>"; };
+		37BF800CA68A803091082350 /* LensLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LensLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BB5085A20E9133D35FF0F70 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		61F230DC79132CAB0E2229E5 /* AdjustmentsDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdjustmentsDecodingTests.swift; sourceTree = "<group>"; };
+		7192BC43EEFF786FAE44A261 /* BundledPresetRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BundledPresetRepository.swift; sourceTree = "<group>"; };
+		761DDDB86100566342BE6ECA /* EditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorView.swift; sourceTree = "<group>"; };
+		7CDBF41D976BEE74D6CE782F /* CameraView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		9BB642AFF5C961F0FD0F14C6 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		9E65C9B42229BFEC6AC78B00 /* LensLabTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LensLabTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A42CA595C441E1190C6F1341 /* PresetDecodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetDecodingTests.swift; sourceTree = "<group>"; };
+		BE2027AF41E455EEE9B00B84 /* PresetRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetRepository.swift; sourceTree = "<group>"; };
+		D30DE92BF8E9766A54241122 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+		D6D10ECE9033D23BA43DFE91 /* Preset.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preset.swift; sourceTree = "<group>"; };
+		E26B0A61F2730CCF691F2000 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		E6CA214282828CDCACEECC63 /* PresetsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PresetsViewModel.swift; sourceTree = "<group>"; };
+		E8CE731D635A28B2480E2C16 /* LensLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LensLabApp.swift; sourceTree = "<group>"; };
+		FECF68939E7D82C0B21CB483 /* Presets */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Presets; path = LensLab/Resources/Presets; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1CA869776C0F2165862F0A54 /* Presets */ = {
+			isa = PBXGroup;
+			children = (
+				33A7F6AA8E253DF6DF3BF286 /* PresetsView.swift */,
+				E6CA214282828CDCACEECC63 /* PresetsViewModel.swift */,
+			);
+			path = Presets;
+			sourceTree = "<group>";
+		};
+		62E3F8B8C3E4A413F8AA5CCB /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				7CDBF41D976BEE74D6CE782F /* CameraView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		6BB608079BFC43B4AD8AEC78 /* ImageEngine */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ImageEngine;
+			sourceTree = "<group>";
+		};
+		6D9C9EA83BC81E5054C1B9D5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9BB642AFF5C961F0FD0F14C6 /* AppCoordinator.swift */,
+				E8CE731D635A28B2480E2C16 /* LensLabApp.swift */,
+				E26B0A61F2730CCF691F2000 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7F02A5E8C74A1EE0A4FDC1E1 = {
+			isa = PBXGroup;
+			children = (
+				FF3E9617F5725D5419067531 /* LensLab */,
+				E68E9E9653D301FED0F37F82 /* Tests */,
+				EDA8E47BA7F773334B713DF0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		876928BFD0470BED98C27475 /* Editor */ = {
+			isa = PBXGroup;
+			children = (
+				761DDDB86100566342BE6ECA /* EditorView.swift */,
+			);
+			path = Editor;
+			sourceTree = "<group>";
+		};
+		87AE07722A0A1F6D0D5BEFC7 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				4BB5085A20E9133D35FF0F70 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		8BE9EDAEA08E18D5E7BBE952 /* Gallery */ = {
+			isa = PBXGroup;
+			children = (
+				D30DE92BF8E9766A54241122 /* GalleryView.swift */,
+			);
+			path = Gallery;
+			sourceTree = "<group>";
+		};
+		99FB55A05E7C84DD675BDA49 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				7192BC43EEFF786FAE44A261 /* BundledPresetRepository.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		ADA1809664301745FF13955D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				19662CA85420D6750A4E5673 /* Assets.xcassets */,
+				FECF68939E7D82C0B21CB483 /* Presets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		B46DF0B5916E83812CBC99B5 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				214EF56947D65949E57F470A /* DomainError.swift */,
+				D6D10ECE9033D23BA43DFE91 /* Preset.swift */,
+				BE2027AF41E455EEE9B00B84 /* PresetRepository.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		D5CE256AC8D249F4D69B4206 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				62E3F8B8C3E4A413F8AA5CCB /* Camera */,
+				876928BFD0470BED98C27475 /* Editor */,
+				8BE9EDAEA08E18D5E7BBE952 /* Gallery */,
+				1CA869776C0F2165862F0A54 /* Presets */,
+				87AE07722A0A1F6D0D5BEFC7 /* Settings */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E078338CABBF794D968DECF5 /* CameraEngine */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = CameraEngine;
+			sourceTree = "<group>";
+		};
+		E68E9E9653D301FED0F37F82 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				61F230DC79132CAB0E2229E5 /* AdjustmentsDecodingTests.swift */,
+				A42CA595C441E1190C6F1341 /* PresetDecodingTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		EDA8E47BA7F773334B713DF0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				37BF800CA68A803091082350 /* LensLab.app */,
+				9E65C9B42229BFEC6AC78B00 /* LensLabTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FF3E9617F5725D5419067531 /* LensLab */ = {
+			isa = PBXGroup;
+			children = (
+				6D9C9EA83BC81E5054C1B9D5 /* App */,
+				E078338CABBF794D968DECF5 /* CameraEngine */,
+				99FB55A05E7C84DD675BDA49 /* Data */,
+				B46DF0B5916E83812CBC99B5 /* Domain */,
+				D5CE256AC8D249F4D69B4206 /* Features */,
+				6BB608079BFC43B4AD8AEC78 /* ImageEngine */,
+				ADA1809664301745FF13955D /* Resources */,
+			);
+			path = LensLab;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3ED52D0D04BE3E51975F438A /* LensLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BED5BDBF355FC10585DC4867 /* Build configuration list for PBXNativeTarget "LensLab" */;
+			buildPhases = (
+				0959D778FF4EB6F60EFD483B /* Sources */,
+				67386F98560C7530BB3068DD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LensLab;
+			packageProductDependencies = (
+			);
+			productName = LensLab;
+			productReference = 37BF800CA68A803091082350 /* LensLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+		59851F722ACB120A6EBA68F2 /* LensLabTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5FC0583D1CE4321DBCD4B34D /* Build configuration list for PBXNativeTarget "LensLabTests" */;
+			buildPhases = (
+				D9CF027D02FEDD880952659E /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				89D4D6DBAFC268FDC599FC4E /* PBXTargetDependency */,
+			);
+			name = LensLabTests;
+			packageProductDependencies = (
+			);
+			productName = LensLabTests;
+			productReference = 9E65C9B42229BFEC6AC78B00 /* LensLabTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		27633EA420679E26EE5DEDF2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 06255C6F889260609C546B3D /* Build configuration list for PBXProject "LensLab" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7F02A5E8C74A1EE0A4FDC1E1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EDA8E47BA7F773334B713DF0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3ED52D0D04BE3E51975F438A /* LensLab */,
+				59851F722ACB120A6EBA68F2 /* LensLabTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		67386F98560C7530BB3068DD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B6C2B2CB713D8697F6524E2 /* Assets.xcassets in Resources */,
+				B9618F72C7521BC4CFC59DA3 /* Presets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0959D778FF4EB6F60EFD483B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F6AC77553D7CDC21522DE4FD /* AppCoordinator.swift in Sources */,
+				4623873806793AF568A6EB30 /* BundledPresetRepository.swift in Sources */,
+				4920BDDE2FF304BF5C4A5657 /* CameraView.swift in Sources */,
+				A4F4C4C0774680B0ABC0C841 /* DomainError.swift in Sources */,
+				E9A7F53D17E002FFAB2A0A95 /* EditorView.swift in Sources */,
+				0EE0CB93CF99E7A9DBA98364 /* GalleryView.swift in Sources */,
+				F9D65FB02D2AD24385FD3999 /* LensLabApp.swift in Sources */,
+				81331B443BEAD5009FA75380 /* Preset.swift in Sources */,
+				939492FF6A2D22644CE638F9 /* PresetRepository.swift in Sources */,
+				576A1ED06DB1CFC7EFEAE841 /* PresetsView.swift in Sources */,
+				D35894D45632BDCBB6159217 /* PresetsViewModel.swift in Sources */,
+				0689173890E207871B1EEB49 /* RootView.swift in Sources */,
+				414BF6386B98977DBEFA3196 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9CF027D02FEDD880952659E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B511E8F136536352D4FCD0C5 /* AdjustmentsDecodingTests.swift in Sources */,
+				7D7E33966DEA770CA8EB571D /* PresetDecodingTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		89D4D6DBAFC268FDC599FC4E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3ED52D0D04BE3E51975F438A /* LensLab */;
+			targetProxy = 7CCCC1F5ED447C40B826FBBA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3F05EFC0C0164CE0E2BBD47E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lenslab.LensLabTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LensLab.app/LensLab";
+			};
+			name = Release;
+		};
+		47BD440EF60AAF1F5F393E02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LensLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lenslab.LensLab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5BD4FE2B33B7ABC6BED0F099 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lenslab.LensLabTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LensLab.app/LensLab";
+			};
+			name = Debug;
+		};
+		ABA10B55B55B5F6BE793F050 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = LensLab/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.lenslab.LensLab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EBCD5CB2ABACE00FEC1C1E63 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		F4A477EE9562CB4F3151AF70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		06255C6F889260609C546B3D /* Build configuration list for PBXProject "LensLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F4A477EE9562CB4F3151AF70 /* Debug */,
+				EBCD5CB2ABACE00FEC1C1E63 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5FC0583D1CE4321DBCD4B34D /* Build configuration list for PBXNativeTarget "LensLabTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BD4FE2B33B7ABC6BED0F099 /* Debug */,
+				3F05EFC0C0164CE0E2BBD47E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BED5BDBF355FC10585DC4867 /* Build configuration list for PBXNativeTarget "LensLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABA10B55B55B5F6BE793F050 /* Debug */,
+				47BD440EF60AAF1F5F393E02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 27633EA420679E26EE5DEDF2 /* Project object */;
+}
